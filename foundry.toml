@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.20"
+
+remappings = [
+    "@predicate/contracts/=node_modules/@predicate/contracts/src/",
+    "predicate-contracts/=lib/predicate-contracts/src/"
+]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
